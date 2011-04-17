@@ -5,4 +5,4 @@ A bunch of links for my reference :
 * [[Thrift Jira | https://issues.apache.org/jira/browse/THRIFT]] 
 
 ##TODO
-*Read Pubsubhubbub protocol.
+* Read Pubsubhubbub protocol.
